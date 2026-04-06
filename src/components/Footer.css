@@ -1,0 +1,148 @@
+.footer {
+  position: relative;
+  background: linear-gradient(to top, rgba(15, 23, 42, 1), rgba(15, 23, 42, 0.8));
+  color: var(--text-muted);
+  padding: 100px 8% 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+.footer-glow {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 200px;
+  background: radial-gradient(ellipse, rgba(139, 92, 246, 0.15) 0%, transparent 60%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-brand {
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+}
+
+.footer-logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.footer-logo-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.footer-brand-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(139, 92, 246, 0.6));
+}
+
+.footer h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.footer-description {
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.footer-links, .footer-contact {
+  flex: 1;
+  min-width: 150px;
+}
+
+.footer h4 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.hover-text {
+  display: block;
+  text-decoration: none;
+  color: var(--text-muted);
+  margin: 15px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.hover-text:hover {
+  color: white;
+  transform: translateX(5px);
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.highlight {
+  color: #c4b5fd;
+  transition: color 0.3s ease;
+}
+
+.hover-text:hover .highlight {
+  color: #a855f7;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 80px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 30px;
+  font-size: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 968px) {
+  .footer-container {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 80px 5% 20px;
+    text-align: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .footer-brand {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .footer-logo-wrapper {
+    justify-content: center;
+  }
+
+  .hover-text:hover {
+    transform: none; /* Remove slide on centered mobile */
+    color: white;
+  }
+}
